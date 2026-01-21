@@ -2,22 +2,21 @@ import { useState } from "react";
 
 import DescriptionLanguage from "./DescriptionLanguage";
 
-const ButtonLanguage = ({ title, description }) => {
-  const [selected, setSelected] = useState(null);
-  const select = () => {
-    if (selected === null) {
-      setSelected(true);
-    } else {
-      setSelected(null);
-    }
-  };
+const ButtonLanguage = ({
+  title,
+  description,
+  currentOpen,
+  definedCurrentOpen,
+}) => {
   return (
     <>
-      {" "}
-      <button onClick={select} className={selected && "selected"}>
+      <button
+        onClick={definedCurrentOpen}
+        className={currentOpen ? "selected" : ""}
+      >
         {title}
       </button>
-      {selected && (
+      {currentOpen && (
         <DescriptionLanguage title={title} description={description} />
       )}
     </>

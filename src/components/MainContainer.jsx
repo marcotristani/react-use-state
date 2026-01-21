@@ -4,6 +4,8 @@ import languages from "../data/languages";
 import { useState } from "react";
 
 const MainContainer = () => {
+  const [selected, setSelected] = useState(null);
+
   return (
     <main>
       <div className="container-button">
@@ -12,6 +14,12 @@ const MainContainer = () => {
             key={language.id}
             title={language.title}
             description={language.description}
+            currentOpen={selected === language.id}
+            definedCurrentOpen={() =>
+              setSelected((current) =>
+                selected === language.id ? null : language.id,
+              )
+            }
           />
         ))}
       </div>
