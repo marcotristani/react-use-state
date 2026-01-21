@@ -1,4 +1,3 @@
-import DescriptionLanguage from "./DescriptionLanguage";
 import ButtonLanguage from "./ButtonLanguage";
 import languages from "../data/languages";
 
@@ -9,10 +8,13 @@ const MainContainer = () => {
     <main>
       <div className="container-button">
         {languages.map((language) => (
-          <ButtonLanguage key={language.id} title={language.title} />
+          <ButtonLanguage
+            key={language.id}
+            title={language.title}
+            description={language.description}
+          />
         ))}
       </div>
-      {/* <DescriptionLanguage /> */}
     </main>
   );
 };

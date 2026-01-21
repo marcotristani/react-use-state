@@ -1,5 +1,8 @@
 import { useState } from "react";
-const ButtonLanguage = ({ title }) => {
+
+import DescriptionLanguage from "./DescriptionLanguage";
+
+const ButtonLanguage = ({ title, description }) => {
   const [selected, setSelected] = useState(null);
   const select = () => {
     if (selected === null) {
@@ -8,11 +11,16 @@ const ButtonLanguage = ({ title }) => {
       setSelected(null);
     }
   };
-
   return (
-    <button onClick={select} className={selected && "selected"}>
-      {title}
-    </button>
+    <>
+      {" "}
+      <button onClick={select} className={selected && "selected"}>
+        {title}
+      </button>
+      {selected && (
+        <DescriptionLanguage title={title} description={description} />
+      )}
+    </>
   );
 };
 export default ButtonLanguage;
