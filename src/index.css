@@ -3,3 +3,45 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/*Utility class */
+
+/*Regole Pagina*/
+
+/*Regole Header*/
+header {
+  font-size: xx-large;
+  font-weight: bolder;
+  padding: 20px 20px;
+  background-color: beige;
+}
+
+/*Regole Main */
+main {
+  padding: 50px 70px;
+}
+main .container-button button {
+  padding: 8px 15px;
+  background-color: blue;
+  color: white;
+  margin-right: 20px;
+  border-radius: 10px;
+  font-size: large;
+  font-weight: 700;
+}
+main .container-button .selected {
+  background-color: orange;
+  color: black;
+}
+main .container-description {
+  margin-top: 50px;
+  padding: 10px;
+  width: 100%;
+  border: 1px gray solid;
+  border-radius: 10px;
+  min-height: 150px;
+}
+main .container-description h3 {
+  font-size: large;
+  margin-bottom: 7px;
+}
