@@ -4,8 +4,6 @@
   box-sizing: border-box;
 }
 
-/*Utility class */
-
 /*Regole Pagina*/
 
 /*Regole Header*/
@@ -29,10 +27,6 @@ main .container-button button {
   font-size: large;
   font-weight: 700;
 }
-main .container-button .selected {
-  background-color: orange;
-  color: black;
-}
 main .container-description {
   margin-top: 50px;
   padding: 10px;
@@ -44,4 +38,9 @@ main .container-description {
 main .container-description h3 {
   font-size: large;
   margin-bottom: 7px;
+}
+/*Main Utility class  */
+main .container-button .selected {
+  background-color: orange;
+  color: black;
 }
