@@ -1,6 +1,6 @@
-const DescriptionLanguage = ({ title, description }) => {
+const DescriptionLanguage = ({ title, description, currentOpen }) => {
   return (
-    <div className="container-description">
+    <div className="description">
       <h3>{title}</h3>
       <p>{description}</p>
     </div>

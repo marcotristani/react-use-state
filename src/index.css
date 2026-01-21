@@ -27,24 +27,27 @@ main .container-button button {
   font-size: large;
   font-weight: 700;
 }
-main .container-button {
-  position: relative;
-  width: 100%;
-  height: 300px;
-}
 main .container-description {
-  margin-top: 50px;
-  padding: 10px;
+  margin-top: 30px;
   width: 100%;
   border: 1px gray solid;
   border-radius: 10px;
-  height: 150px;
-  position: absolute;
-  overflow: scroll;
+  min-height: 150px;
 }
-main .container-description h3 {
+main .container-description .description {
+  padding: 10px;
+}
+main .container-description .description h3 {
   font-size: large;
   margin-bottom: 7px;
+}
+main .container-description .unselected-description {
+  text-align: center;
+  height: 150px;
+  line-height: 150px;
+  border-radius: 10px;
+  background-color: red;
+  color: white;
 }
 /*Main Utility class  */
 main .container-button .selected {

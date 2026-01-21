@@ -2,12 +2,7 @@ import { useState } from "react";
 
 import DescriptionLanguage from "./DescriptionLanguage";
 
-const ButtonLanguage = ({
-  title,
-  description,
-  currentOpen,
-  definedCurrentOpen,
-}) => {
+const ButtonLanguage = ({ title, currentOpen, definedCurrentOpen }) => {
   return (
     <>
       <button
@@ -16,9 +11,6 @@ const ButtonLanguage = ({
       >
         {title}
       </button>
-      {currentOpen && (
-        <DescriptionLanguage title={title} description={description} />
-      )}
     </>
   );
 };
